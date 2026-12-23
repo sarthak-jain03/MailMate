@@ -1,4 +1,4 @@
-# Email Agent — LangGraph + Streamlit
+# MailMate - AI-Powered Agentic Email Assistant
 
 An agentic email assistant built with LangGraph and Streamlit. You describe what you want to send and to whom — the AI drafts it, you review it, tweak it if needed, and send it directly from your Gmail.
 
@@ -41,8 +41,8 @@ State is persisted across the interrupt using `InMemorySaver`, so the graph can 
 **1. Clone and install dependencies**
 
 ```bash
-git clone https://github.com/sarthak-jain03/Langgraph-EMAIL_AGENT.git
-cd Langgraph-EMAIL_AGENT
+git clone https://github.com/sarthak-jain03/MailMate.git
+cd MailMate
 pip install -r requirements.txt
 ```
 
@@ -92,7 +92,7 @@ The same file is also sent as an attachment in the actual email.
 ## Project structure
 
 ```
-Email-Agent/
+MailMate/
 ├── app.py                 # Streamlit UI + LangGraph agent
 ├── agent.py               # Standalone CLI version of the agent
 ├── send_email.py          # Gmail SMTP sender with attachment support
